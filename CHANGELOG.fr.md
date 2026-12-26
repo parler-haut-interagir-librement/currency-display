@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=d37f13ad6114d2174b1cf8f563496fe05617a73c136a56390c930dbbc756de9e -->
+<!-- phil-dev source-sha256=22da77554266f74e4830d18a8f0cf2285f8115030f889e0c13e49ac0ba388b36 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `phil/currency-display` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.4-alpha - 2026-12-26
+
+### Sécurité
+
+- Le type de document de le fichier de la Banque centrale européenne écrit en UTF-16 ou en UTF-32 est refusé aussi :
+  il échappait au contrôle, qui cherche `<!DOCTYPE` dans les octets, et une entité de 100 ko nommée 5 000 fois donnait
+  500 Mo de texte.
 
 ## 0.1.3-alpha - 2026-12-22
 
